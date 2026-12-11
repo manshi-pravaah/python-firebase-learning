@@ -1,1 +1,1 @@
-# python-firebase-learning
+# Python Firebase Emulator
